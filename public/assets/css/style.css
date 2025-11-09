@@ -1,0 +1,32 @@
+body {
+    font-family: "Lato", sans-serif;
+}
+.theme-navbar {
+    background-color: #0066cc;
+}
+.theme-bg-light {
+    background-color: #62a8ee;
+}
+
+.theme-orange-btn {
+    background-color: #ff6600;
+}
+.theme-orange-btn:hover {
+    background-color: #ff6600;
+    opacity: 0.9;
+}
+.theme-green-btn {
+    background-color: #28a745;
+}
+
+.theme-green-btn:hover {
+    background-color: #28a745;
+    opacity: 0.9;
+}
+.theme-footer {
+    background-color: #0066cc;
+}
+.carousel-item img {
+    height: 400px; /* Set required height */
+    object-fit: cover;
+}
